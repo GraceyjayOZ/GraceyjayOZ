@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there 👋, I'm Gracey  
 
-<!--
-**GraceyjayOZ/GraceyjayOZ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔐 Cybersecurity enthusiast | 💻 Aspiring Python Automator | 🌍 Lifelong Learner  
 
-Here are some ideas to get you started:
+## 🚀 About Me  
+- 🌱 Currently learning *Python, Networking, and Cybersecurity*  
+- 🔭 Working on automation scripts and security projects  
+- 🎯 Goal: Become a professional in *cyber defense & ethical hacking*  
+- ⚡ Fun fact: I love solving puzzles and breaking things (ethically 😉)  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills & Tools  
+- *Languages:* Python, C, 
+- *Operating Systems:* Linux, Windows  
+- *Security Tools:* Wireshark, Nmap(beginner)  
